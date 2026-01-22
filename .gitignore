@@ -1,0 +1,5 @@
+*.pt
+*.ckpt
+pretrained_models/
+fast_synthesizer/
+outputs/
